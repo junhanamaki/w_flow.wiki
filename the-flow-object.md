@@ -4,6 +4,8 @@ The flow object can be accessed at any time in a Process, and it allows to acces
 
 ### data
 
+It's how a Process can access its inputs and also where it should write its output values.
+
 For a Process that is invoked with the following hash:
 
 ```ruby
