@@ -2,7 +2,7 @@ Welcome to the w_flow wiki!
 
 [the basics](https://github.com/junhanamaki/w_flow/wiki/the-basics)
 
-[execution order](https://github.com/junhanamaki/w_flow/wiki/execution-order)
+[Process elements and execution order](https://github.com/junhanamaki/w_flow/wiki/Process-elements-and-execution-order)
 
 [flow object](https://github.com/junhanamaki/w_flow/wiki/flow-object)
 
