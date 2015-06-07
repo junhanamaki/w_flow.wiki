@@ -1,6 +1,6 @@
 Welcome to the w_flow wiki!
 
-[Process](https://github.com/junhanamaki/w_flow/wiki/Process)
+[The basics](https://github.com/junhanamaki/w_flow/wiki/The-basics)
 
 [the flow object](https://github.com/junhanamaki/w_flow/wiki/the-flow-object)
 
