@@ -8,4 +8,4 @@ Welcome to the w_flow wiki!
 
 [report object](https://github.com/junhanamaki/w_flow/wiki/report-object)
 
-[Configuration](https://github.com/junhanamaki/w_flow/wiki/configuration)
+[Configuration](https://github.com/junhanamaki/w_flow/wiki/Configuration)
