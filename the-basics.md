@@ -47,6 +47,8 @@ As mentioned early, Processes can be reused to compose a workflow, to do so use 
 
 ```ruby
 class ComplexProcess
+  include WFlow::Process
+
   # you can pass as many Processes as you want
   execute SimpleProcess, AnotherSimpleProcess
 
@@ -58,4 +60,19 @@ end
 
 Processes in execute will be called before perform, so in this case it will first run SimpleProcess, followed by AnotherSimpleProcess, and lastly call perform of ComplexProcess.
 
-This is the basics, you should check [Execution order](https://github.com/junhanamaki/w_flow/wiki/Execution-order) to see what other stuff we can do inside a Process.
+You may want to terminate a process (because something went wrong), in that case just do flow.failure!:
+
+```ruby
+class ComplexProcess
+  include WFlow::Process
+
+  def perform
+    # something went wrong, mark as failure
+    flow.failure!
+  end
+end
+```
+
+This will immediately interrupt Process execution and set failure on returned report (you can check if a Process failed by doing report.failure?).
+
+This is the basics, you should check [Process elements and execution order](https://github.com/junhanamaki/w_flow/wiki/Process-elements-and-execution-order) to see what other stuff we can do inside a Process.
