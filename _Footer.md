@@ -1,0 +1,1 @@
+[next](https://github.com/junhanamaki/w_flow/wiki/the-flow-object)
