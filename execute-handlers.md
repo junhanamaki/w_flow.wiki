@@ -13,6 +13,8 @@ class TestProcess
   execute ThisRaisesStop,    stop: :stop_this_one?
 
   execute BulkOperation,     around: :call_many_times
+
+  execute Combined,          if: -> { true }, around: :do_stuff, failure: -> { false }
 end
 ```
 
