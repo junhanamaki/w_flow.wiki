@@ -44,3 +44,33 @@ TestProcess#perform
 DependencyProcess#finalize
 TestProcess#finalize
 ```
+
+For method execute, you can have as many executes as you want, and pass as many Processes as you need:
+
+```ruby
+class TestProcess
+  include WFLow::Process
+
+  execute SomeProcess, AnotherProcess, YetAnotherOne
+
+  execute OneMore
+end
+```
+
+This is useful when we want to configure execute by passing handlers, like:
+
+```ruby
+class TestProcess
+  include WFLow::Process
+
+  execute AlwaysDoThis
+
+  execute ThisOneOnlySometimes, if: :execute_this_one?
+
+  def execute_this_one?
+    [true, false].sample
+  end
+end
+```
+
+Check more about handlers by following [execute handlers](https://github.com/junhanamaki/w_flow/wiki/execute-handlers)
