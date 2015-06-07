@@ -20,16 +20,16 @@ class TestProcess
   # after setup the Processes passed to execute will be called
   execute DependencyProcess
 
-  # perform get called after all Processes in execute finishes
   def perform
+    # perform get called after all Processes in execute finishes
   end
 
-  # will be called for all executed Processes after the main Process concludes
   def finalize
+    # will be called for all executed Processes after the main Process concludes, if setup was invoked without raising interrupts
   end
 
-  # this will be called when a flow failure is signaled
   def rollback
+    # this will be called when a flow failure is signaled, for all Processes that concluded method perform
   end
 end
 ```
