@@ -54,4 +54,18 @@ class SampleProcess
 end
 ```
 
-method run can also be invoked with an hash, where you can set failure and stop handlers.
+method run can also be invoked with an hash, where you can set failure and stop handlers:
+
+```ruby
+class SampleProcess
+  include WFlow::Process
+
+  execute BulkOperation, around: :call_many_times
+
+  def call_many_times(worker)
+    10.times do
+      worker.run(failure: -> { false }, stop: -> { false })
+    end
+  end
+end
+```
