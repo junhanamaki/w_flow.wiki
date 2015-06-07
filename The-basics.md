@@ -21,10 +21,25 @@ class SimpleProcess
   include WFlow::Process
 
   def perform
-    # flow.data.user_id
+    # user_id available as flow.data.user_id
   end
 end
 
 SimpleProcess.run(user_id: 10)
+```
+
+If you want Process to output values, you can save as attributes in flow.data, and will than become available in returned object from run:
+
+```ruby
+class SimpleProcess
+  include WFlow::Process
+
+  def perform
+    flow.data.hello_world = 'Hello world'
+  end
+end
+
+report = SimpleProcess.run
+puts report.data.hello_world
 ```
 
