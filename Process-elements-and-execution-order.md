@@ -21,11 +21,11 @@ class TestProcess
   execute DependencyProcess
 
   def perform
-    # perform get called after all Processes in execute finishes
+    # perform gets called after all Processes in execute finishes
   end
 
   def finalize
-    # will be called for all executed Processes after the main Process concludes, if setup was invoked without raising interrupts
+    # will be called for all executed Processes after the main Process concludes
   end
 
   def rollback
